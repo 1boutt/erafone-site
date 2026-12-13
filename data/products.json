@@ -1,0 +1,130 @@
+[
+  {
+    "name": "vivo X500",
+    "brand": "vivo",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_x500_black_01.webp",
+    "slug": "vivo-x500",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "vivo X Fold6",
+    "brand": "vivo",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_x_fold6_blu_1.webp",
+    "slug": "vivo-x-fold6",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "vivo X500 Pro Max",
+    "brand": "vivo",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_x500_pro_max_orange_1.webp",
+    "slug": "vivo-x500-pro-max",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "Infinix Hot 70 Pro 5G",
+    "brand": "Infinix",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/i/n/infinix_hot_70_pro_5g_purple_01_1.webp",
+    "slug": "infinix-hot-70-pro-5g",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "vivo V80",
+    "brand": "vivo",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_v80_purple_01_1.webp",
+    "slug": "vivo-v80",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "TECNO Spark 50S 5G",
+    "brand": "Tecno",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/t/e/tecno_spark_50s_5g_burgundy_1_2.webp",
+    "slug": "tecno-spark-50s-5g",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "Infinix Smart 20e 4G",
+    "brand": "Infinix",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/i/n/infinix_smart_20e_red_01.webp",
+    "slug": "infinix-smart-20e-4g",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "Motorola G37",
+    "brand": "Motorola",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/m/o/motorola_g37_impenetrable_01.webp",
+    "slug": "motorola-g37",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "itel Power 80",
+    "brand": "itel",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/i/t/itel_power_80_black_01.webp",
+    "slug": "itel-power-80",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "itel A200",
+    "brand": "itel",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/i/t/itel_a200_titanium_01.webp",
+    "slug": "itel-a200",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "vivo V80 FE",
+    "brand": "vivo",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/v/8/v80_fe_green_1_2.webp",
+    "slug": "vivo-v80-fe",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "Motorola Razr Fold",
+    "brand": "Motorola",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/m/t/mtrla_razr_fold_blk_1.webp",
+    "slug": "motorola-razr-fold",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "itel A100Cs",
+    "brand": "itel",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/i/t/itel_a100cs_orange_01.webp",
+    "slug": "itel-a100cs",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "OPPO Find N5 Fold",
+    "brand": "OPPO",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/o/p/oppo-find-n5-fold-white_01.jpg",
+    "slug": "oppo-find-n5-fold-16-512gb-white",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "Motorola Signature",
+    "brand": "Motorola",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/m/o/motorola_signature_carbon_1.webp",
+    "slug": "motorola-signature",
+    "source": "public-crawl-reference",
+    "price": null
+  },
+  {
+    "name": "Apple iPhone 16 Pro",
+    "brand": "Apple",
+    "image": "https://cdnpro.eraspace.com/media/catalog/product/i/p/iphone_16_pro_desert_titanium_01_4.jpg",
+    "slug": "apple-iphone-16-pro",
+    "source": "public-crawl-reference",
+    "price": null
+  }
+]
