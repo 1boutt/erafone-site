@@ -4,7 +4,6 @@
     "brand": "vivo",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_x500_black_01.webp",
     "slug": "vivo-x500",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -12,7 +11,6 @@
     "brand": "vivo",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_x_fold6_blu_1.webp",
     "slug": "vivo-x-fold6",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -20,7 +18,6 @@
     "brand": "vivo",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_x500_pro_max_orange_1.webp",
     "slug": "vivo-x500-pro-max",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -28,7 +25,6 @@
     "brand": "Infinix",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/i/n/infinix_hot_70_pro_5g_purple_01_1.webp",
     "slug": "infinix-hot-70-pro-5g",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -36,7 +32,6 @@
     "brand": "vivo",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/v/i/vivo_v80_purple_01_1.webp",
     "slug": "vivo-v80",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -44,7 +39,6 @@
     "brand": "Tecno",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/t/e/tecno_spark_50s_5g_burgundy_1_2.webp",
     "slug": "tecno-spark-50s-5g",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -52,7 +46,6 @@
     "brand": "Infinix",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/i/n/infinix_smart_20e_red_01.webp",
     "slug": "infinix-smart-20e-4g",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -60,7 +53,6 @@
     "brand": "Motorola",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/m/o/motorola_g37_impenetrable_01.webp",
     "slug": "motorola-g37",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -68,7 +60,6 @@
     "brand": "itel",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/i/t/itel_power_80_black_01.webp",
     "slug": "itel-power-80",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -76,7 +67,6 @@
     "brand": "itel",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/i/t/itel_a200_titanium_01.webp",
     "slug": "itel-a200",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -84,7 +74,6 @@
     "brand": "vivo",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/v/8/v80_fe_green_1_2.webp",
     "slug": "vivo-v80-fe",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -92,7 +81,6 @@
     "brand": "Motorola",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/m/t/mtrla_razr_fold_blk_1.webp",
     "slug": "motorola-razr-fold",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -100,7 +88,6 @@
     "brand": "itel",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/i/t/itel_a100cs_orange_01.webp",
     "slug": "itel-a100cs",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -108,7 +95,6 @@
     "brand": "OPPO",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/o/p/oppo-find-n5-fold-white_01.jpg",
     "slug": "oppo-find-n5-fold-16-512gb-white",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -116,7 +102,6 @@
     "brand": "Motorola",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/m/o/motorola_signature_carbon_1.webp",
     "slug": "motorola-signature",
-    "source": "public-crawl-reference",
     "price": null
   },
   {
@@ -124,7 +109,6 @@
     "brand": "Apple",
     "image": "https://cdnpro.eraspace.com/media/catalog/product/i/p/iphone_16_pro_desert_titanium_01_4.jpg",
     "slug": "apple-iphone-16-pro",
-    "source": "public-crawl-reference",
     "price": null
   }
 ]
