@@ -1,0 +1,1 @@
+window.STORE_SUPABASE_URL="https://qqzksuioessohwiykoyr.supabase.co";window.STORE_SUPABASE_KEY="sb_publishable_8H7dailps21662OW64ifxA_UzwvPr04";window.storeClient=window.supabase.createClient(window.STORE_SUPABASE_URL,window.STORE_SUPABASE_KEY);
