@@ -1,73 +1,13 @@
 <!doctype html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Belanja gadget dan aksesori di toko online independen kami.">
-  <title>Eràspace Online Store</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="topline">Belanja gadget lebih mudah • Layanan pelanggan setiap hari</div>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="Beranda">Eràspace<span>Online Store</span></a>
-    <form class="search" id="search-form" role="search">
-      <input id="search-input" type="search" placeholder="Cari smartphone, tablet, aksesori..." aria-label="Cari produk">
-      <button type="submit">Cari</button>
-    </form>
-    <nav class="header-links" aria-label="Navigasi akun">
-      <a href="#kategori">Kategori</a>
-      <a href="#produk">Produk</a>
-      <a href="#bantuan">Bantuan</a>
-      <a class="cart-link" href="#keranjang">Keranjang <b id="cart-count">0</b></a>
-    </nav>
-  </header>
-  <nav class="category-nav" aria-label="Kategori utama">
-    <a href="#produk" data-category="Semua">Semua</a>
-    <a href="#produk" data-category="Smartphone">Smartphone</a>
-    <a href="#produk" data-category="Tablet">Tablet</a>
-    <a href="#produk" data-category="Laptop">Laptop</a>
-    <a href="#produk" data-category="Aksesori">Aksesori</a>
-  </nav>
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">TOKO GADGET ONLINE</p>
-        <h1>Teknologi pilihan untuk aktivitas setiap hari.</h1>
-        <p>Temukan smartphone, perangkat pintar, dan aksesori dalam satu tempat.</p>
-        <a class="primary-button" href="#produk">Jelajahi produk</a>
-      </div>
-      <div class="hero-art" aria-hidden="true"><div class="device device-one"></div><div class="device device-two"></div><div class="orb"></div></div>
-    </section>
-    <section class="benefits" aria-label="Keuntungan belanja">
-      <div><strong>Produk pilihan</strong><span>Katalog gadget terkurasi</span></div>
-      <div><strong>Pembayaran mudah</strong><span>Metode pembayaran dikelola toko</span></div>
-      <div><strong>Bantuan pelanggan</strong><span>Dukungan untuk pesanan Anda</span></div>
-    </section>
-    <section class="section" id="kategori">
-      <div class="section-heading"><div><p class="eyebrow">JELAJAHI</p><h2>Belanja berdasarkan kategori</h2></div></div>
-      <div class="category-grid">
-        <a href="#produk" data-category="Smartphone"><span class="category-icon">▯</span><b>Smartphone</b></a>
-        <a href="#produk" data-category="Tablet"><span class="category-icon">▣</span><b>Tablet</b></a>
-        <a href="#produk" data-category="Laptop"><span class="category-icon">▱</span><b>Laptop</b></a>
-        <a href="#produk" data-category="Aksesori"><span class="category-icon">◉</span><b>Aksesori</b></a>
-      </div>
-    </section>
-    <section class="section" id="produk">
-      <div class="section-heading"><div><p class="eyebrow">PILIHAN TOKO</p><h2>Produk pilihan</h2><p class="muted">Produk contoh untuk rancangan awal. Admin nantinya dapat mengelola katalog sendiri.</p></div>
-        <select id="category-filter" aria-label="Filter kategori"><option>Semua</option><option>Smartphone</option><option>Tablet</option><option>Laptop</option><option>Aksesori</option></select>
-      </div>
-      <div class="product-grid" id="product-grid">
-        <article class="product-card" data-category="Smartphone" data-name="Smartphone seri unggulan"><div class="product-art phone-art">PHONE</div><div class="product-info"><small>SMARTPHONE</small><h3>Smartphone Seri Unggulan</h3><p class="price">Harga menunggu pengaturan Admin</p><button class="add-button" data-add="Smartphone Seri Unggulan">Tambah ke keranjang</button></div></article>
-        <article class="product-card" data-category="Tablet" data-name="Tablet untuk produktivitas"><div class="product-art tablet-art">TABLET</div><div class="product-info"><small>TABLET</small><h3>Tablet untuk Produktivitas</h3><p class="price">Harga menunggu pengaturan Admin</p><button class="add-button" data-add="Tablet untuk Produktivitas">Tambah ke keranjang</button></div></article>
-        <article class="product-card" data-category="Laptop" data-name="Laptop harian"><div class="product-art laptop-art">LAPTOP</div><div class="product-info"><small>LAPTOP</small><h3>Laptop Harian</h3><p class="price">Harga menunggu pengaturan Admin</p><button class="add-button" data-add="Laptop Harian">Tambah ke keranjang</button></div></article>
-        <article class="product-card" data-category="Aksesori" data-name="Aksesori gadget"><div class="product-art accessory-art">GEAR</div><div class="product-info"><small>AKSESORI</small><h3>Aksesori Gadget</h3><p class="price">Harga menunggu pengaturan Admin</p><button class="add-button" data-add="Aksesori Gadget">Tambah ke keranjang</button></div></article>
-      </div>
-      <p class="empty-state" id="empty-state" hidden>Produk tidak ditemukan.</p>
-    </section>
-    <section class="newsletter" id="bantuan"><div><p class="eyebrow">BUTUH BANTUAN?</p><h2>Tim toko siap membantu Anda.</h2><p>Informasi kontak dan pusat bantuan akan dikelola melalui Admin.</p></div><a class="light-button" href="mailto:layanan@example.com">Hubungi toko</a></section>
-  </main>
-  <footer class="footer"><a class="brand footer-brand" href="#">Eràspace<span>Online Store</span></a><p>© <span id="year"></span> Eràspace Online Store. Toko independen.</p><small>Website ini bukan situs resmi dan tidak berafiliasi dengan Eraspace atau Erajaya Group.</small></footer>
-  <script src="app.js"></script>
-</body>
-</html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101b34"><meta name="description" content="Temukan smartphone, smartwatch, tablet, dan aksesori pilihan di toko gadget independen kami."><title>Gadget Store — Belanja Gadget Online</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="announcement">Belanja gadget lebih mudah · Pilihan produk untuk kebutuhan sehari-hari</div>
+<header class="header"><a class="logo" href="./"><span class="logo-mark">G</span><span>GADGET<span class="logo-light">STORE</span><small>ONLINE SHOP</small></span></a><form class="search" id="search-form"><span>⌕</span><input id="search-input" type="search" placeholder="Cari smartphone, smartwatch, aksesori..." aria-label="Cari produk"><button>Cari</button></form><div class="header-actions"><a href="#brands">Brand</a><a href="#categories">Kategori</a><button class="cart-button" id="open-cart">♧ <span>Keranjang</span><b id="cart-count">0</b></button></div></header>
+<nav class="nav"><a href="#home">Beranda</a><a href="#categories">Kategori</a><a href="#brands">Brand pilihan</a><a href="#catalog">Semua produk</a><a href="#help">Bantuan</a></nav>
+<main id="home"><section class="hero-wrap"><div class="hero"><div class="hero-copy"><span class="pill">GADGET & LIFESTYLE</span><h1>Temukan teknologi yang menemani harimu.</h1><p>Jelajahi pilihan smartphone, smartwatch, tablet, dan aksesori dari berbagai brand.</p><a class="btn-primary" href="#catalog">Belanja sekarang <span>→</span></a></div><div class="hero-visual"><div class="hero-circle"></div><div class="hero-device hero-phone"></div><div class="hero-device hero-watch"></div><div class="hero-spark">✦</div></div></div></section>
+<section class="trust-row"><div><i>✓</i><span><b>Katalog pilihan</b><small>Beragam produk gadget</small></span></div><div><i>⌂</i><span><b>Layanan toko</b><small>Informasi dari pengelola</small></span></div><div><i>♡</i><span><b>Belanja praktis</b><small>Temukan produk lebih mudah</small></span></div><div><i>◎</i><span><b>Bantuan pelanggan</b><small>Hubungi tim toko</small></span></div></section>
+<section class="section" id="categories"><div class="section-head"><div><span class="eyebrow">JELAJAHI TOKO</span><h2>Belanja berdasarkan kategori</h2><p>Pilih kategori untuk menemukan produk yang Anda cari.</p></div></div><div class="category-grid" id="category-grid"></div></section>
+<section class="brand-strip" id="brands"><div class="section-head"><div><span class="eyebrow">BRAND FAVORIT</span><h2>Brand pilihan</h2></div><div class="brand-arrows"><button id="brand-prev">‹</button><button id="brand-next">›</button></div></div><div class="brand-list" id="brand-list"></div></section>
+<section class="section catalog-section" id="catalog"><div class="section-head catalog-head"><div><span class="eyebrow">KOLEKSI PRODUK</span><h2>Temukan produk pilihan</h2><p id="result-count">Memuat katalog produk…</p></div><div class="catalog-tools"><select id="category-filter" aria-label="Filter kategori"><option value="Semua">Semua kategori</option></select><select id="sort-filter" aria-label="Urutkan produk"><option value="featured">Rekomendasi</option><option value="az">Nama A–Z</option><option value="za">Nama Z–A</option></select></div></div><div class="product-grid" id="product-grid"><div class="loading">Menyiapkan katalog produk…</div></div><div class="load-more-wrap"><button class="btn-outline" id="load-more">Muat produk lainnya</button></div><p class="empty-state" id="empty-state" hidden>Produk tidak ditemukan. Coba kata kunci atau kategori lain.</p></section>
+<section class="help-banner" id="help"><div><span class="eyebrow">KAMI SIAP MEMBANTU</span><h2>Butuh informasi produk?</h2><p>Hubungi pengelola toko untuk menanyakan ketersediaan, harga, dan proses pemesanan.</p></div><a class="btn-light" href="mailto:admin@gadgetstore.example">Hubungi toko <span>→</span></a></section></main>
+<footer><div class="footer-main"><a class="logo footer-logo" href="./"><span class="logo-mark">G</span><span>GADGET<span class="logo-light">STORE</span><small>ONLINE SHOP</small></span></a><p>Toko gadget independen. Informasi harga dan ketersediaan dikonfirmasi oleh pengelola toko.</p><div class="footer-links"><a href="#home">Beranda</a><a href="#catalog">Produk</a><a href="#help">Bantuan</a></div></div><div class="footer-bottom">© <span id="year"></span> Gadget Store. Seluruh hak cipta dilindungi.<small>Website independen, tidak berafiliasi dengan Eraspace atau Erajaya Group.</small></div></footer>
+<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja"><div class="drawer-head"><div><span class="eyebrow">RINGKASAN</span><h2>Keranjang Anda</h2></div><button id="close-cart">×</button></div><div id="cart-items" class="cart-items"></div><div class="drawer-foot"><p>Harga dan ongkos kirim akan dikonfirmasi oleh pengelola toko.</p><button class="btn-primary full" id="request-order" disabled>Pemesanan belum tersedia</button></div></aside><div class="toast" id="toast" role="status"></div><script src="app.js"></script></body></html>

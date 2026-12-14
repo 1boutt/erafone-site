@@ -1,14 +1,15 @@
-# Eràspace Online Store
+# Gadget Store — Independent storefront
 
-Initial responsive storefront prototype for an independent online gadget store.
+Responsive independent gadget storefront reconstructed from the supplied Apify crawl export.
 
-## Files
-- `index.html` — storefront structure
-- `styles.css` — responsive visual styling
-- `app.js` — basic category filtering, search, and cart-count demonstration
+## Included
+- 896 normalized product records extracted from the supplied crawl.
+- Brand/category browsing, search, sorting, incremental loading, product detail view, and front-end cart.
+- Customer-facing navigation stays on this independent site; original product page URLs are not exposed as customer links.
 
-## Important
-This is an independent project. It is not the official Eraspace website and is not affiliated with Eraspace or Erajaya Group. Use only original or properly licensed brand assets, product photos, banners, text, and other materials.
+## Not connected yet
+- Prices were not present in the crawl's Product structured data; prices are intentionally not fabricated.
+- The crawl export did not contain original HTML/CSS/JavaScript or screenshot binaries.
+- Authentication, Admin dashboard, inventory editing, database sync, shipping, checkout, payment, order submission, and store contact routing still need the owner's backend credentials and actual contact details. The cart is currently a front-end cart only.
 
-## Current limitations
-The product cards are demonstration placeholders. Login, registration, checkout, payment processing, order management, database integration, and Admin dashboard are not implemented yet. The cart count is a front-end demonstration only.
+This is an independent project and is not affiliated with Eraspace or Erajaya Group. Use product images and brand assets only when you have permission or the rights to use them.
